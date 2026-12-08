@@ -1,0 +1,8 @@
+astropy==8.0.3
+casadi==3.8.2
+ipykernel==7.4.0
+llnl-ssapy==1.1.12
+matplotlib==3.11.2
+nbconvert==7.17.2
+numpy==2.5.5
+ssatk==1.2.0
